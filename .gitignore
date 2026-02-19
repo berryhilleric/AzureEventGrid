@@ -1,0 +1,37 @@
+# Ignore node_modules in all subprojects
+producer/node_modules/
+consumer/node_modules/
+
+# Ignore build and dist folders in all subprojects
+producer/dist/
+producer/build/
+consumer/dist/
+consumer/build/
+
+# Ignore logs and coverage in all subprojects
+producer/logs/
+producer/coverage/
+consumer/logs/
+consumer/coverage/
+
+# Ignore environment files in all subprojects
+producer/.env
+producer/.env.*
+consumer/.env
+consumer/.env.*
+
+# Ignore VS Code settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# TypeScript build info
+producer/*.tsbuildinfo
+consumer/*.tsbuildinfo
+
+# Misc
+*.swp
+*.swo
+*.code-workspace
